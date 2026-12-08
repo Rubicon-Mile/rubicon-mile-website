@@ -1,0 +1,10 @@
+{
+  "project": "rubicon-mile-website",
+  "framework": "Next.js 16.5.1 + React 19 + Tailwind 4",
+  "designMd": null,
+  "fonts": ["Zilla Slab", "Spectral", "Libre Franklin"],
+  "preserved": [],
+  "introduced": ["Hallmark Newsprint theme tokens", "page.css stamp", "SVG mile-marker logo"],
+  "productUrl": null,
+  "contentSource": "content/Rubicon-Mile-Website-Copy.md"
+}

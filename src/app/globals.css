@@ -1,0 +1,9 @@
+/* Hallmark · shape: Conversational FAQ + Field Record · genre: modern-minimal · theme: Furrow (by request) · job: join · draw: e33b13
+ * hero: Stage · nav: edge-aligned · footer: colophon block · imagery: survey map + photographs · signature: settlement notebook on lane map
+ * axes: light/grotesk-sans/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P_ok H_ok E_ok S_ok R_ok V_ok · weakest: photo, highway stand-in until Rubicon tractor-trailer arrives */
+/* waive 77: Straight answers is a ruled disclosure object; width is the Q&A grid, not a thin prose column */
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./base.css" layer(base);
+@import "./page.css";
